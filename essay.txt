@@ -1,0 +1,45 @@
+- forEach → runs a function on every item in the array, but you can’t break or continue. It always goes through all elements.
+- for...of → gives you each item directly, and you can break, continue, or use await inside the loop
+******************************************************************
+Hoisting ==هي عملية رفع الdecleration 
+برفع تعريف المتغير بس مش باخد القيمه معاه 
+ومن الامثله انه عندي ال var لما اعملها hoisting قيمتها هتبقي بال undefined 
+لكن ال let وال const هيقولي انه cannot acsess المتغير before intillization 
+
+TDZ== المسافه مابين السكوب بتاعي الي لحظه ما التعريف الي انا عامله للمتغير 
+console.log(a);
+var a = 5;
+في ال var هيقولي undefined 
+console.log(b); 
+let b = 10;
+في ال let حصل ال refrenssErorr وال هو TDZ وهيقولي 
+انه cannot acsess المتغير before intillization
+
+************************************************
+== this called equal it compares between two elements based on value only 
+=== this called equality t compares between two elements based on value and data Type
+***********************************************
+try انا بحط فيها الكود الي ممكن يبقي غلط 
+وال catch بتلقط ال error دا 
+مثال من الفرونت  
+async function fetchData() {
+  try {
+    let response = await fetch("https://api.example.com/data");
+    let data = await response.json();
+    console.log(data);
+  } catch (error) {
+    console.log( error.message);
+  }
+}
+
+fetchData();
+*********************************************************************
+type convertion that is an operation to conver the data type for variable like 
+le x=10;
+console.log(Boolean(x)); //true
+
+type correction :js is an auto correction lang like 
+
+console.log(10 + '10') //1010
+console.log(10 - '10') //0
+*****************************************************************
